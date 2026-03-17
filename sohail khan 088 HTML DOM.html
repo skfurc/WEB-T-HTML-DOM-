@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DOM & CSS Manipulation</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f4f4f4;
+padding:20px;
+}
+
+.section{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.box{
+width:200px;
+height:100px;
+background:gray;
+margin-top:10px;
+}
+
+button{
+padding:8px 12px;
+margin-top:10px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Name: Sohail Khan | Registration Number: 088</h1>
+
+
+<!-- DOM EXAMPLE 1 -->
+<div class="section">
+<h2>1. Change Text (getElementById)</h2>
+
+<p id="demo1">Original Text</p>
+
+<button onclick="changeText()">Change Text</button>
+</div>
+
+
+<!-- DOM EXAMPLE 2 -->
+<div class="section">
+<h2>2. Change HTML Content (innerHTML)</h2>
+
+<p id="demo2">Hello</p>
+
+<button onclick="changeHTML()">Change HTML</button>
+</div>
+
+
+<!-- DOM EXAMPLE 3 -->
+<div class="section">
+<h2>3. Change Image (src)</h2>
+
+<img id="img" src="https://via.placeholder.com/150">
+
+<br>
+
+<button onclick="changeImage()">Change Image</button>
+</div>
+
+
+<!-- DOM EXAMPLE 4 -->
+<div class="section">
+<h2>4. Change Attribute</h2>
+
+<a id="link" href="https://www.google.com">Go to Google</a>
+
+<br>
+
+<button onclick="changeLink()">Change Link</button>
+</div>
+
+
+<!-- DOM EXAMPLE 5 -->
+<div class="section">
+<h2>5. Show/Hide Element</h2>
+
+<p id="hideText">This text will disappear</p>
+
+<button onclick="hideText()">Hide</button>
+<button onclick="showText()">Show</button>
+</div>
+
+
+<!-- CSS MANIPULATION 1 -->
+<div class="section">
+<h2>6. Change Background Color</h2>
+
+<div id="box1" class="box"></div>
+
+<button onclick="bgChange()">Change Color</button>
+</div>
+
+
+<!-- CSS MANIPULATION 2 -->
+<div class="section">
+<h2>7. Change Text Color</h2>
+
+<p id="textColor">Watch my color change</p>
+
+<button onclick="textColorChange()">Change Text Color</button>
+</div>
+
+
+<!-- CSS MANIPULATION 3 -->
+<div class="section">
+<h2>8. Change Font Size</h2>
+
+<p id="fontSize">Increase my size</p>
+
+<button onclick="fontChange()">Increase Size</button>
+</div>
+
+
+<!-- CSS MANIPULATION 4 -->
+<div class="section">
+<h2>9. Hide Element using CSS</h2>
+
+<p id="cssHide">I will vanish using CSS</p>
+
+<button onclick="cssHide()">Hide</button>
+</div>
+
+
+<!-- CSS MANIPULATION 5 -->
+<div class="section">
+<h2>10. Change Border</h2>
+
+<div id="box2" class="box"></div>
+
+<button onclick="borderChange()">Add Border</button>
+</div>
+
+
+<script>
+
+// DOM 1
+function changeText(){
+document.getElementById("demo1").innerHTML = "Text Changed!";
+}
+
+// DOM 2
+function changeHTML(){
+document.getElementById("demo2").innerHTML = "<b>Bold Text Now</b>";
+}
+
+// DOM 3
+function changeImage(){
+document.getElementById("img").src = "https://via.placeholder.com/150/0000FF";
+}
+
+// DOM 4
+function changeLink(){
+document.getElementById("link").href = "https://www.facebook.com";
+}
+
+// DOM 5
+function hideText(){
+document.getElementById("hideText").style.display = "none";
+}
+
+function showText(){
+document.getElementById("hideText").style.display = "block";
+}
+
+
+// CSS 1
+function bgChange(){
+document.getElementById("box1").style.background = "red";
+}
+
+// CSS 2
+function textColorChange(){
+document.getElementById("textColor").style.color = "blue";
+}
+
+// CSS 3
+function fontChange(){
+document.getElementById("fontSize").style.fontSize = "30px";
+}
+
+// CSS 4
+function cssHide(){
+document.getElementById("cssHide").style.visibility = "hidden";
+}
+
+// CSS 5
+function borderChange(){
+document.getElementById("box2").style.border = "5px solid black";
+}
+
+</script>
+
+</body>
+</html>
